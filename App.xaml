@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Application xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Zikr2.App">
+    <Application.Resources>
+        <ResourceDictionary>
+
+            <!-- Основные цвета - Зеленая тема -->
+            <Color x:Key="Primary">#1B5E20</Color>
+            <Color x:Key="PrimaryLight">#4CAF50</Color>
+            <Color x:Key="PrimaryDark">#0D3B12</Color>
+            <Color x:Key="PrimaryVariant">#2E7D32</Color>
+            <Color x:Key="Accent">#00BCD4</Color>
+            <Color x:Key="Warning">#FF9800</Color>
+            <Color x:Key="Error">#F44336</Color>
+            <Color x:Key="Success">#4CAF50</Color>
+
+            <!-- Текстовые цвета -->
+            <Color x:Key="TextPrimary">#212121</Color>
+            <Color x:Key="TextSecondary">#757575</Color>
+            <Color x:Key="TextHint">#BDBDBD</Color>
+            <Color x:Key="TextWhite">#FFFFFF</Color>
+
+            <!-- Фоновые цвета -->
+            <Color x:Key="Background">#F5F5F5</Color>
+            <Color x:Key="Surface">#FFFFFF</Color>
+            <Color x:Key="SurfaceVariant">#FAFAFA</Color>
+
+            <!-- Глобальные стили -->
+            <Style TargetType="NavigationPage">
+                <Setter Property="BarBackgroundColor" Value="{StaticResource Primary}" />
+                <Setter Property="BarTextColor" Value="{StaticResource TextWhite}" />
+            </Style>
+
+            <Style TargetType="ContentPage">
+                <Setter Property="BackgroundColor" Value="{StaticResource Background}" />
+            </Style>
+
+            <Style TargetType="Button">
+                <Setter Property="BackgroundColor" Value="{StaticResource Primary}" />
+                <Setter Property="TextColor" Value="{StaticResource TextWhite}" />
+                <Setter Property="FontSize" Value="14" />
+                <Setter Property="FontAttributes" Value="Bold" />
+                <Setter Property="HeightRequest" Value="48" />
+                <Setter Property="CornerRadius" Value="24" />
+            </Style>
+
+            <Style TargetType="Entry">
+                <Setter Property="BackgroundColor" Value="{StaticResource SurfaceVariant}" />
+                <Setter Property="TextColor" Value="{StaticResource TextPrimary}" />
+                <Setter Property="PlaceholderColor" Value="{StaticResource TextHint}" />
+                <Setter Property="FontSize" Value="14" />
+                <Setter Property="HeightRequest" Value="48" />
+            </Style>
+
+            <Style TargetType="Label">
+                <Setter Property="TextColor" Value="{StaticResource TextPrimary}" />
+                <Setter Property="FontSize" Value="14" />
+            </Style>
+
+            <Style TargetType="CollectionView">
+                <Setter Property="BackgroundColor" Value="Transparent" />
+            </Style>
+
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

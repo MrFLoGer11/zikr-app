@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Zikr2.Pages.LoginPage"
+             Title="Поток исправлений - Вход"
+             BackgroundColor="#1A237E">
+
+    <Grid>
+        <Grid BackgroundColor="#1A237E" Opacity="0.95"/>
+
+        <Ellipse Fill="#283593" WidthRequest="400" HeightRequest="400" 
+                 HorizontalOptions="Start" VerticalOptions="Start" 
+                 Margin="-150,-150,0,0" Opacity="0.3"/>
+        <Ellipse Fill="#1565C0" WidthRequest="300" HeightRequest="300" 
+                 HorizontalOptions="End" VerticalOptions="End" 
+                 Margin="0,0,-100,-100" Opacity="0.2"/>
+
+        <ScrollView VerticalOptions="Center" HorizontalOptions="Center">
+            <VerticalStackLayout Spacing="25" WidthRequest="340" Padding="0">
+
+                <Border BackgroundColor="White"
+                        WidthRequest="100" HeightRequest="100"
+                        StrokeThickness="0"
+                        StrokeShape="RoundRectangle 50"
+                        HorizontalOptions="Center"
+                        Margin="0,20,0,10">
+                    <Border.Shadow>
+                        <Shadow Brush="Black" Opacity="0.2" Radius="20" Offset="0,8"/>
+                    </Border.Shadow>
+                    <Label Text="🔧" FontSize="50" 
+                           HorizontalOptions="Center" 
+                           VerticalOptions="Center"/>
+                </Border>
+
+                <Label Text="ПОТОК"
+                       FontSize="34"
+                       FontAttributes="Bold"
+                       TextColor="White"
+                       HorizontalOptions="Center"/>
+
+                <Label Text="ИСПРАВЛЕНИЙ"
+                       FontSize="28"
+                       FontAttributes="Bold"
+                       TextColor="#90CAF9"
+                       HorizontalOptions="Center"
+                       Margin="0,-10,0,0"/>
+
+                <Label Text="Служба КИПиА ООО 'ЭФКО'"
+                       FontSize="13"
+                       TextColor="#B3E5FC"
+                       HorizontalOptions="Center"
+                       Margin="0,10,0,20"/>
+
+                <Border BackgroundColor="White"
+                        Padding="30,35,30,35"
+                        StrokeThickness="0"
+                        StrokeShape="RoundRectangle 30">
+                    <Border.Shadow>
+                        <Shadow Brush="Black" Opacity="0.15" Radius="25" Offset="0,10"/>
+                    </Border.Shadow>
+
+                    <VerticalStackLayout Spacing="20">
+
+                        <Label Text="ВОЙТИ В СИСТЕМУ"
+                               FontSize="18"
+                               FontAttributes="Bold"
+                               TextColor="#1A237E"
+                               HorizontalOptions="Center"/>
+
+                        <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="8">
+                            <Border Grid.Column="0"
+                                    BackgroundColor="#E8EAF6"
+                                    WidthRequest="50"
+                                    StrokeThickness="0"
+                                    StrokeShape="RoundRectangle 14">
+                                <Label Text="👤" FontSize="18" 
+                                       HorizontalOptions="Center" 
+                                       VerticalOptions="Center"/>
+                            </Border>
+                            <Entry x:Name="emailEntry"
+                                   Grid.Column="1"
+                                   Placeholder="Логин"
+                                   BackgroundColor="#F5F5F5"
+                                   HeightRequest="50"
+                                   FontSize="15"
+                                   TextColor="#1A237E"/>
+                        </Grid>
+
+                        <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="8">
+                            <Border Grid.Column="0"
+                                    BackgroundColor="#E8EAF6"
+                                    WidthRequest="50"
+                                    StrokeThickness="0"
+                                    StrokeShape="RoundRectangle 14">
+                                <Label Text="🔒" FontSize="18" 
+                                       HorizontalOptions="Center" 
+                                       VerticalOptions="Center"/>
+                            </Border>
+                            <Entry x:Name="passwordEntry"
+                                   Grid.Column="1"
+                                   Placeholder="Пароль"
+                                   IsPassword="True"
+                                   BackgroundColor="#F5F5F5"
+                                   HeightRequest="50"
+                                   FontSize="15"
+                                   TextColor="#1A237E"/>
+                        </Grid>
+
+                        <Button Text="ВОЙТИ"
+                                BackgroundColor="#1A237E"
+                                TextColor="White"
+                                HeightRequest="55"
+                                CornerRadius="28"
+                                FontSize="16"
+                                FontAttributes="Bold"
+                                Clicked="OnLoginClicked"
+                                Margin="0,10,0,0"/>
+
+                        <Label x:Name="messageLabel"
+                               TextColor="#D32F2F"
+                               HorizontalOptions="Center"
+                               FontSize="13"
+                               Margin="0,10,0,0"
+                               IsVisible="False"/>
+                    </VerticalStackLayout>
+                </Border>
+
+                <Label Text="v3.0"
+                       FontSize="11"
+                       TextColor="#90CAF9"
+                       HorizontalOptions="Center"
+                       Margin="0,20,0,0"/>
+            </VerticalStackLayout>
+        </ScrollView>
+    </Grid>
+</ContentPage>
